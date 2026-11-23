@@ -2,6 +2,17 @@
 
 Updated every Monday by the weekly review. Newest notes on top.
 
+## 2026-11-23 · weekly review #4 (week 16–22 Nov)
+- BLOCKER STILL ON (3rd week): zero posts went live. Every post Metricool tried this week (17, 18, 21 Nov, 10:00 and 16:00, YouTube + Facebook) shows ERROR "You have reached your Metricool account limit". Last live post is still ep09 (6 Nov). Today's 23 Nov posts (FB 10:00 ep14 sorry; YT+FB 16:00 ep18 counting) are PENDING — check their status tonight.
+- Numbers: YouTube 65 views 16–19 Nov (20–22 Nov not in yet), 0 subscribers gained, 1 lost → 32. Views are old videos only and are fading (26–27/day → 5–7/day). Facebook: Metricool now returns 0 followers and no reels at all, even for 2–8 Nov when 9 reels were live — the Facebook page may be disconnected in Metricool (Kinshuk to check). Per-video YouTube views/watch time still not returned.
+- Timing test: still NOT possible (0 posts live in 10:00/16:00). Keep 10:00/16:00. Old-slot baseline stays: Facebook 07:00 ~129 avg views vs 19:00 ~24.
+- Rule: stop re-scheduling the same backlog every night. This week the nightly run re-uploaded ep18/ep14/ep15/ep17 four times and all failed, and none of it was logged. Until a post actually goes live: schedule ONLY ONE test post per day (ep18 counting 4-5-6 on YouTube + Facebook at 10:00), check getScheduledPosts next night, and log the result in EPISODE_LOG.md (date, ep id, "retry", status).
+- Rule: do NOT render new episodes while posting is blocked — ep10–ep18 are ready and unseen. Once one post shows PUBLISHED, release the backlog 2 a day (10:00/16:00) in the order from last week (ep18, ep14, ep15, ep17, ep16, ep12, ep11, ep10, ep13), then resume new episodes.
+- Rule: if a post goes live, also log it with its YouTube link so next Monday can rank per-video results and start the timing test.
+- Rule: content lessons unchanged (no new data): sudden problem + big emotion in first 2 s; title "मोको + strong feeling! + emoji + lesson"; favour counting and feelings conflicts; bedtime/calm max 1 a week; 25–30 s, lesson by ~8 s, say-along repeat line, end "कल फिर मिलेंगे! 👋".
+- Rule: the Sunday compilation must be a long video (8+ min, normal YouTube video, not a Short) — only long videos earn the 4,000 watch hours.
+- vidIQ credits: 125 left (resets 10 Dec). Under 300: no paid vidIQ calls; reuse the starting keywords.
+
 ## 2026-11-16 · weekly review #3 (week 9–15 Nov)
 - BLOCKER STILL ON: zero new posts went live this week. Last live post is ep09 (6 Nov 07:00). All 19 posts scheduled after that (ep10–ep18 + 8 Nov compilation, YouTube and Facebook) show ERROR "You have reached your Metricool account limit". Also no new episodes were made or logged after ep18 (last repo commit 10 Nov), and nothing is scheduled from 11 Nov onward. Channel has been silent for 10 days.
 - Numbers this week (no new content): YouTube 51 views (9–12 Nov; 13–15 Nov not in yet), 0 subscribers gained, still 33. YouTube per-video watch time not returned by Metricool. Facebook: 0 new reel views, followers still 6. Lifetime FB reels unchanged: 783 views on 10 reels, average view 2–8 s.

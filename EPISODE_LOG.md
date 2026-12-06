@@ -23,3 +23,4 @@ ep16 | 2026-11-09 16:00 | Healthy habits | eating fresh fruits (farm) | मो�
 week-2026-11-08 | 2026-11-08 13:00 | Compilation | 13 episodes | मोको की 13 नई कहानियाँ ☁️🌈 | Hindi Cartoon Stories for Kids | FAILED – Metricool limit (not published)
 ep17 | 2026-11-10 10:00 | Weather and nature | hot sunny day: shade and drinking water (park) | मोको को लगी गर्मी! 🥵☁️ गर्मी में पानी पियो | Hindi Cartoon Story | FAILED – Metricool limit (not published) | Google voices
 ep18 | 2026-11-10 16:00 | Numbers and shapes | counting 4, 5, 6 (school) | चलो गिनती सीखें! 🔢☁️ चार पाँच छह | Hindi Cartoon Story | FAILED – Metricool limit (not published) | Google voices
+week-2026-12-06 | 2026-12-06 13:00 | Compilation | 9 episodes | मोको की 9 नई कहानियाँ ☁️🌈 | Hindi Cartoon Stories for Kids | scheduled YouTube + Facebook

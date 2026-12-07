@@ -2,6 +2,18 @@
 
 Updated every Monday by the weekly review. Newest notes on top.
 
+## 2026-12-07 · weekly review #6 (week 30 Nov–6 Dec)
+- BLOCKER ENDED ON YOUTUBE: 30 Nov 10:00 still ERROR (limit), but from 1 Dec every YouTube post went live. Backlog released in the planned order: ep18 (1 Dec 10:00), ep14 + ep15 (2 Dec), ep17 + ep16 (3 Dec), ep12 + ep11 (4 Dec), ep10 + ep13 (5 Dec), plus the 9-episode compilation (6 Dec 13:00, normal video). 11 new YouTube uploads in total.
+- FACEBOOK STILL DOWN: every Facebook post now fails with "No Facebook page connected" (1 Dec ep18, 6 Dec compilation); 2–5 Dec had no Facebook copy at all. Metricool returns 0 for all Facebook metrics. Kinshuk must reconnect the Facebook page in Metricool. Until he does, schedule YouTube only and do not count Facebook failures as content failures.
+- Numbers: YouTube 7 views 30 Nov–3 Dec (4–6 Dec not in yet, data lags), 0 gained, 0 lost → 32 subscribers. Per-video views / watch time still return empty from Metricool, so no top/bottom ranking possible yet.
+- Timing test: 10 posts are now live in the 10:00/16:00 slots on YouTube, but there is no per-video data to compare, and Facebook (where the old-slot baseline lives: 07:00 ~129 vs 19:00 ~24) is disconnected. Verdict: too thin — keep 10:00/16:00.
+- Rule: RESUME NEW EPISODES NOW. The backlog is used up and NOTHING is scheduled from 7 Dec onward. Render and schedule 2 new Shorts every day at 10:00 and 16:00 on YouTube (add Facebook back only once it is reconnected). Do not drop to the one-test-post-a-day rule any more.
+- Rule: fix the log. EPISODE_LOG.md still marks ep10–ep18 as "FAILED". Each night, add one line per post with the real status and YouTube link (e.g. "ep18 | 2026-12-01 10:00 | republished | PUBLISHED YT https://www.youtube.com/shorts/7IlTaFsf3Ow | FB: no page connected"). ep10–ep18 topics have now been shown — do not repeat them for 30 days.
+- Rule: topic mix for new episodes (no new data, keep Nov lessons): 1 counting episode every 2 days (counting 7-8-9 next, then 10), feelings conflicts (anger, fear, jealousy, waiting your turn), safety with Grandpa Wind (hot stove, stairs, strangers at the door). Healthy habits at most 3 a week. Bedtime/calm at most 1 a week (ep13 was just posted, so none until 13 Dec). Avoid colours/letters for one week (ep10/ep11 just went out).
+- Rule: content form unchanged: sudden problem + big emotion in first 2 s; title "मोको + strong feeling! + emoji + lesson"; 25–30 s, lesson by ~8 s, say-along repeat line, end "कल फिर मिलेंगे! 👋".
+- Rule: the 13 Dec Sunday compilation must be 8+ minutes (this week's 9-story one was too short for watch hours). Use ep01–ep18 plus the new week's episodes (~20+ stories), post as a normal YouTube video, not a Short.
+- vidIQ credits: 75 left (resets 10 Dec). Under 300: no paid vidIQ calls; reuse the starting keywords.
+
 ## 2026-11-30 · weekly review #5 (week 23–29 Nov)
 - BLOCKER STILL ON (4th week): zero posts went live. All 15 posts this week (23 Nov FB ep14 + YT/FB ep18; then ep18 YT + FB at 10:00 every day 24–29 Nov) show ERROR "You have reached your Metricool account limit". Last live post is still ep09 (6 Nov). Today's 30 Nov 10:00 ep18 test (YT + FB) is PENDING — check its status tonight.
 - Numbers: YouTube only 6 views this week so far (23 Nov; 24–29 Nov not in yet), 0 gained, 0 lost → 32 subscribers. Last week's final total was 75 views (16–22 Nov). Old videos are fading to near zero. Facebook: Metricool returns 0 for followers, reels, views and page media views — the Facebook page still looks disconnected in Metricool. Per-video YouTube views/watch time still not returned (empty).
